@@ -2,7 +2,15 @@
 
 <br>
 
-I’m a <mark style="background-color:yellow;">solution-oriented technologist</mark> with <mark style="background-color:yellow;">10 years of client-facing experience</mark> and <mark style="background-color:yellow;">5 years in web development and Web3</mark>. I enjoy turning complex ideas into practical solutions that are both technically solid and easy for people to use. My background in client service, problem-solving, and <mark style="background-color:yellow;">multilingual communication in French, English and Japanese</mark> helps me connect with people and build with their needs in mind。
+I'm a tech enthusiast driven by <mark style="background-color:orange;">curiosity <mark style="background-color:orange;"> and the desire to <mark style="background-color:orange;">turn ideas into reality <mark style="background-color:orange;">。
+
+I see programming as a tool for creation, a vehicle that allows me to transform concepts into tangible solutions and bring ideas to life。
+
+What excites me most about technology isn't just the code itself, but its potential to solve real-world problems, explore new possibilities, and create things that have a meaningful impact。
+
+I enjoy experimenting with different technologies, learning new tools, and finding ways to bridge the gap between ideas and their real-world applications.
+
+For me, programming is not the end goal; <mark style="background-color:orange;">it's the means through which ideas become reality<mark style="background-color:orange;">。
 
 <br>
 
