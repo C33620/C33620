@@ -6,7 +6,7 @@ I'm a tech enthusiast driven by <mark style="background-color:orange;">curiosity
 
 I see programming as a tool for creation, a vehicle that allows me to transform concepts into tangible solutions and bring ideas to life。
 
-What excites me most about technology isn't just the code itself, but its potential to solve real-world problems, explore new possibilities, and create things that have a meaningful impact。
+What excites me most about technology isn't just the code itself, but its potential to solve real-world problems, explore new possibilities, and <mark style="background-color:orange;">create things that have a meaningful impact<mark style="background-color:orange;">。
 
 I enjoy experimenting with different technologies, learning new tools, and finding ways to bridge the gap between ideas and their real-world applications.
 
